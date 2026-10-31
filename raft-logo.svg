@@ -1,7 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1254 1254" width="1254" height="1254" 
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1254 1254" width="1254" height="1254"
 <defs>
-    <path id="shape" fill-rule="evenodd" d="M314 510C314 390 410 297 540 297L720 297C850 297 940 395 940 510C940 600 880 675 805 712L975 898Q982 908 970 908L758 908Q745 908 735 898L518 664Q507 662 507 678L507 898Q507 908 497 908L324 908Q314 908 314 898ZM540 435L700 435C745 435 773 468 773 510C773 556 738 592 690 592L590 592C530 592 490 550 490 497C490 462 510 435 540 435Z"/>
-    <clipPath id="clip"><use href="#shape" clip-rule="evenodd"/></clipPath>
+    <clipPath id="clip">
+      <path clip-rule="evenodd" d="M314 510C314 390 410 297 540 297L720 297C850 297 940 395 940 510C940 600 880 675 805 712L975 898Q982 908 970 908L758 908Q745 908 735 898L518 664Q507 662 507 678L507 898Q507 908 497 908L324 908Q314 908 314 898ZM540 435L700 435C745 435 773 468 773 510C773 556 738 592 690 592L590 592C530 592 490 550 490 497C490 462 510 435 540 435Z"/>
+    </clipPath>
     <radialGradient id="gA" gradientUnits="userSpaceOnUse" cx="480" cy="540" r="350">
       <stop offset="0" stop-color="#2a62f2" stop-opacity="1"/>
       <stop offset="0.3" stop-color="#5b8af6" stop-opacity="0.9"/>
@@ -15,14 +17,10 @@
       <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
     </radialGradient>
   </defs>
-
   <rect width="1254" height="1254" fill="#0042D1"/>
-  <use href="#shape" fill="#ffffff"/>
-
+  <path fill="#ffffff" fill-rule="evenodd" d="M314 510C314 390 410 297 540 297L720 297C850 297 940 395 940 510C940 600 880 675 805 712L975 898Q982 908 970 908L758 908Q745 908 735 898L518 664Q507 662 507 678L507 898Q507 908 497 908L324 908Q314 908 314 898ZM540 435L700 435C745 435 773 468 773 510C773 556 738 592 690 592L590 592C530 592 490 550 490 497C490 462 510 435 540 435Z"/>
   <g clip-path="url(#clip)">
-    <!-- left fold: one region, one smooth gradient -->
     <path d="M314 665C330 570 420 450 540 435C510 440 490 470 490 497C490 550 530 592 590 592L690 592L805 712L990 920L314 920Z" fill="url(#gA)"/>
-    <!-- right fold -->
     <path d="M690 592L805 712L990 810L990 380L690 380Z" fill="url(#gB)"/>
   </g>
 </svg>
